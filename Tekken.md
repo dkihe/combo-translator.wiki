@@ -4,7 +4,7 @@
 - [Motions](#tmotions)
 - [Special Moves](#tspecial-moves)
 - [Special States](#tspecial-states)
-
+---
 <a name="tseparators"></a>
 #### Separators
 Use `,` to separate inputs
