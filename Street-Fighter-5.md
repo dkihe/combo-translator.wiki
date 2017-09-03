@@ -5,7 +5,7 @@
 - [Command Normals](#scommand-normals)
 - [Special Moves](#sspecial-moves)
 - [Critical Arts](#scritical-arts) 
-
+---
  <a name="sseparators"></a>
 #### Separators
 Use `,` to separate inputs
