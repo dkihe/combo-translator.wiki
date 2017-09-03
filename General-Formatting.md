@@ -1,11 +1,8 @@
 ## Formatting 
-- [General](#general)
-    - [Comments](#gcomments)
-    - [Inputs](#ginputs)
+- [Comments](#gcomments)
+- [Inputs](#ginputs)
 
 ---
-<a name="general"></a>
-### General
 <a name="gcomments"></a>
 #### Comments
  Use parentheses to add comments to your combo
