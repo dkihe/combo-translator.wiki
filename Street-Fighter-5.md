@@ -34,7 +34,7 @@
 `,`    
 - Chain      
 `>`,`~`    
-- Cancel
+- Cancel    
 `xx`    
 - Punch   
 `p`    
