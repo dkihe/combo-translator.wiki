@@ -13,7 +13,11 @@ Example:
 - Separator  
 `,`,`_`    
 - Forward  
-`f`    
+`f`
+- Forwardx2  
+`ff`
+- Forwardx3  
+`fff`    
 - Back  
 `b`    
 - Up  
