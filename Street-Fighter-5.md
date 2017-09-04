@@ -30,124 +30,122 @@
 
 <a name="sbuttons"></a>
 ## Buttons/Motions
-### Separator 
+- Separator  
 `,`,`xx`    
-### Chain 
+- Chain  
 `>`,`~`    
-### Punch  
+- Punch   
 `p`    
-### Light Punch 
+- Light Punch  
 `lp`,`st.lp`,`s.lp`,`jab`,`st.jab`    
-### Medium Punch 
+- Medium Punch  
 `mp`,`st.mp`,`s.mp`,`strong`,`st.strong`    
-### Heavy Punch 
+- Heavy Punch  
 `hp`,`st.hp`,`s.hp`,`fierce`,`st.fierce`    
-### Crouching Light Punch 
+- Crouching Light Punch  
 `cr.lp`,`c.lp`,`cr.jab`    
-### Crouching Medium Punch 
+- Crouching Medium Punch  
 `cr.mp`,`c.mp`,`cr.strong`    
-### Crouching Heavy Punch 
+- Crouching Heavy Punch  
 `cr.hp`,`c.hp`,`cr.fierce`    
-### Jumping Light Punch 
+- Jumping Light Punch  
 `j.lp`,`j.jab`    
-### Jumping Medium Punch 
+- Jumping Medium Punch  
 `j.mp`,`j.strong`    
-### Jumping Heavy Punch 
+- Jumping Heavy Punch  
 `j.hp`,`j.fierce`    
-### Punch X2 
-`pp`, `2p`    
-### Kick 
-`k`    
-### Light Kick 
-`lk`,`st.lk`,`s.lk`,`short`,`st.short`    
-### Medium Kick 
-`mk`,`st.mk`,`s.mk`,`forward`,`st.forward`    
-### Heavy Kick 
-`hk`,`st.hk`,`s.hk`,`roundhouse`,`st.roundhouse`    
-### Crouching Light Kick 
-`cr.lk`,`c.lk`,`cr.short`    
-### Crouching Medium Kick 
-`cr.mk`,`c.mk`,`cr.forward`    
-### Crouching Heavy Kick 
-`cr.hk`,`c.hk`,`cr.roundhouse`    
-### Jumping Light Kick 
-`j.lk`,`j.short`    
-### Jumping Medium Kick 
-`j.mk`,`j.forward`    
-### Jumping Heavy Kick 
-`j.hk`,`j.roundhouse`    
-### Forward 
-`f`,`6`    
-### Back 
-`b`,`4`    
-### Up 
-`u`,`8`    
-### Down 
-`d`,`2`    
-### Down Forward 
-`df`,`d/f`,`3`    
-### Down Back 
-`db`,`d/b`,`1`    
-### Up Forward 
-`uf`,`u/f`,`9`    
-### Up Back 
-`ub`,`u/b`,`7`    
-### Neutral 
-`n`,`5`    
-### Hold Back 
-`hb`    
-### Hold Down 
-`hd`    
-### Quarter Circle Forward 
-`qcf`,`236`    
-### Quarter Circle Forward 
-`qcb`,`214`    
-### Dragon Punch Motion Forward 
-`dp`,`fqcf`,`dpf`,`623`    
-### Dragon Punch Motion Back 
-`rdp`,`bqcb`,`dpb`,`421`    
-### Half Circle Forward 
-`hcf`,`41236`    
-### Half Circle Back 
-`hcb`,`63214`    
-### Full Circle Forward 
-`fcf`,`360`,`63214789`    
-### Full Circle Back 
-`fcb`,`41236987`    
-### Charge Back Forward 
-`cbf`,`[4]6`    
-### Charge Down Up 
-`cdu`,`[2]8`    
-### Super Quarter Circle Forward 
-`qcfqcf`,`236236`    
-### Super Quarter Circle Back 
-`qcbqcb`,`214214`    
-### Super Full Circle Forward 
-`fcffcf`,`720`,`6321478963214789`    
-### Super Charge Back Forward 
-`hbfbf`,`[4]646`    
-### Press Punch x2 
+- Press Punch x2  
 `pp`,`2p`    
-### Press Punch x3 
+- Press Punch x3  
 `ppp`,`3p`    
-### Press Kick x2 
+- Kick  
+`k`    
+- Light Kick  
+`lk`,`st.lk`,`s.lk`,`short`,`st.short`    
+- Medium Kick  
+`mk`,`st.mk`,`s.mk`,`forward`,`st.forward`    
+- Heavy Kick  
+`hk`,`st.hk`,`s.hk`,`roundhouse`,`st.roundhouse`    
+- Crouching Light Kick  
+`cr.lk`,`c.lk`,`cr.short`    
+- Crouching Medium Kick  
+`cr.mk`,`c.mk`,`cr.forward`    
+- Crouching Heavy Kick  
+`cr.hk`,`c.hk`,`cr.roundhouse`    
+- Jumping Light Kick  
+`j.lk`,`j.short`    
+- Jumping Medium Kick  
+`j.mk`,`j.forward`    
+- Jumping Heavy Kick  
+`j.hk`,`j.roundhouse` 
+- Press Kick x2  
 `kk`,`2k`    
-### Press Kick x2 
-`kkk`,`3k`    
-### Hold One Button 
+- Press Kick x2  
+`kkk`,`3k`
+- Forward  
+`f`,`6`    
+- Back  
+`b`,`4`    
+- Up  
+`u`,`8`    
+- Down  
+`d`,`2`    
+- Down Forward  
+`df`,`d/f`,`3`    
+- Down Back  
+`db`,`d/b`,`1`    
+- Up Forward  
+`uf`,`u/f`,`9`    
+- Up Back  
+`ub`,`u/b`,`7`    
+- Neutral  
+`n`,`5`    
+- Hold Back  
+`hb`    
+- Hold Down  
+`hd`    
+- Quarter Circle Forward  
+`qcf`,`236`    
+- Quarter Circle Forward  
+`qcb`,`214`    
+- Dragon Punch Motion Forward  
+`dp`,`fqcf`,`dpf`,`623`    
+- Dragon Punch Motion Back  
+`rdp`,`bqcb`,`dpb`,`421`    
+- Half Circle Forward  
+`hcf`,`41236`    
+- Half Circle Back  
+`hcb`,`63214`    
+- Full Circle Forward  
+`fcf`,`360`,`63214789`    
+- Full Circle Back  
+`fcb`,`41236987`    
+- Charge Back Forward  
+`cbf`,`[4]6`    
+- Charge Down Up  
+`cdu`,`[2]8`    
+- Super Quarter Circle Forward  
+`qcfqcf`,`236236`    
+- Super Quarter Circle Back  
+`qcbqcb`,`214214`    
+- Super Full Circle Forward  
+`fcffcf`,`720`,`6321478963214789`    
+- Super Charge Back Forward  
+`hbfbf`,`[4]646`    
+- Hold One Button  
 `h1b`    
-### Hold Two Buttons
+- Hold Two Buttons 
 `h2b`    
-### Tap Punch 
+- Tap Punch  
 `tapp`    
-### V Skill 
+- V Skill  
 `vskill`, `v skill`    
-### V Trigger 
+- V Trigger  
 `vtrigger`, `v trigger`    
-### Counter Hit 
+- Counter Hit 
 `ch`    
-### Crush Counter 
-`cc`    
+- Crush Counter 
+`cc`   
 
 <a name="scharmoves"></a>
 ## Character Moves
