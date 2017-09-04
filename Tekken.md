@@ -1,56 +1,95 @@
-## Tekken
-- [Separators](#tseparators)
-- [Buttons](#tbuttons)
-- [Motions](#tmotions)
-- [Special Moves](#tspecial-moves)
-- [Special States](#tspecial-states)
----
-<a name="tseparators"></a>
-#### Separators
-Use `,` to separate inputs
-> `f, 1, 2, b`
+- [Buttons/Motions](#tbuttons)
+- [Character Moves](#tcharmoves)
+  - [Heihachi](#heihachi)
+  - [Jin](#jin)
+    
 
 <a name="tbuttons"></a>
-#### Buttons
-Use `1`, `2`, `3`, or `4` for face buttons.  Use `+` to combine inputs.
-> `1 2 -> Outputs "1" "2"`
-`1+2 -> Outputs "1+2"`
+## Buttons/Motions
+> NOTE:  Combine terms using `+`
+Example: 
+`1+2 -> Outputs "1+2`
+`1 2 -> Outputs "1","2"`
+- Separator  
+`,`,`_`    
+- Forward  
+`f`    
+- Back  
+`b`    
+- Up  
+`u`    
+- Down  
+`d`    
+- Down Forward  
+`df`,`d/f`    
+- Down Back  
+`db`,`d/b`    
+- Up Forward  
+`uf`,`u/f`    
+- Up Back  
+`ub`,`u/b`    
+- Neutral  
+`n`,`N`   
+- Hold Forward  
+`F`    
+- Hold Back  
+`B` 
+- Hold Up  
+`U` 
+- Hold Down  
+`D`
+- Down Forward  
+`DF`,`D/F`    
+- Down Back  
+`DB`,`D/B`    
+- Up Forward  
+`UF`,`U/F`    
+- Up Back  
+`UB`,`U/B`
+- Quarter Circle Forward  
+`qcf`    
+- Quarter Circle Back  
+`qcb`    
+- Half Circle Forward  
+`hcf`    
+- Half Circle Back  
+`hcb`    
+- One
+`1`
+- Two
+`2`
+- Three
+`3`
+- Four
+`4`
+- Crouch Dash
+`cd`,`CD`
+- While Running
+`wr`,`WR`
+- Instant While Running
+`1wr`,`1WR`
+- While Standing
+`ws`,`WS`
+- Instant While Standing
+`iws`,`iWS`
+- Wall Splat
+`w!`,`W!`
+- Wall Break
+`wb!`,`WB!`
+- Floor Break
+`f!`,`fb!,`F!`,`FB!`
+- Screw
+`s!`,`S!`
+- Counter Hit
+`ch`,`CH`
 
-<a name="tmotions"></a>
-#### Motions
-Directions
-Capitalize input to indicate that the button must be held
 
-|&#8598;`ub, u/b`|&#8593;`u`|&#8599;`uf, u/f`|
-|---|---|---|
-|&#8592;`b`|`N,n`|&#8594;`f`|
-|&#8601;`db, d/b`|&#8595;`d`|&#8600;`d, d/f`|
-`qcf` and `qcb` (Quarter Circle Forward/Back) are also accepted
-
-<a name="tspecial-moves"></a>
-#### Special Moves
-Some special moves are accepted (Currently only `ewgf`/`ewhf` and `CDS`)
->`ewgf -> Outputs "f n d/f f 2"`
-
-<a name="tspecial-states"></a>
-#### Special States
-(instant)While Standing
->`iws, iWS, ws, WS`
-
-(instant)While Running
->`iwr, iWR, wr, WR`
-
-Wall Splat
->`w!, W!`
-
-Wall Break
->`wb!, WB!`
-
-Floor Break
->`f!, F!, fb!, FB!`
-
-Screw
->`s!, S!`
-
-Counter Hit
->`ch, CH`
+<a name="tcharmoves"></a>
+## Character Moves
+> Work in progress
+<a name="heihachi"></a>
+### Heihachi
+`ewgf`, `EWGF`
+<a name="jin"></a>
+### Jin
+`ewhf`, `EWHF`, `cds`, `CDS`
