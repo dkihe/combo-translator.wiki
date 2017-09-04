@@ -54,33 +54,33 @@ Example:
 `hcf`    
 - Half Circle Back  
 `hcb`    
-- One
+- One    
 `1`
-- Two
+- Two    
 `2`
-- Three
+- Three    
 `3`
-- Four
+- Four    
 `4`
-- Crouch Dash
+- Crouch Dash    
 `cd`,`CD`
-- While Running
+- While Running    
 `wr`,`WR`
-- Instant While Running
+- Instant While Running    
 `1wr`,`1WR`
-- While Standing
+- While Standing    
 `ws`,`WS`
-- Instant While Standing
+- Instant While Standing    
 `iws`,`iWS`
-- Wall Splat
+- Wall Splat    
 `w!`,`W!`
-- Wall Break
+- Wall Break    
 `wb!`,`WB!`
-- Floor Break
+- Floor Break    
 `f!`,`fb!,`F!`,`FB!`
-- Screw
+- Screw     
 `s!`,`S!`
-- Counter Hit
+- Counter Hit    
 `ch`,`CH`
 
 
