@@ -31,9 +31,11 @@
 <a name="sbuttons"></a>
 ## Buttons/Motions
 - Separator  
-`,`,`xx`    
-- Chain  
+`,`    
+- Chain      
 `>`,`~`    
+- Cancel
+`xx`    
 - Punch   
 `p`    
 - Light Punch  
