@@ -1,82 +1,238 @@
-## Street Fighter 5
-- [Separators](#sseparators)
-- [Buttons](#sbuttons)
-- [Motions](#smotions)
-- [Command Normals](#scommand-normals)
-- [Special Moves](#sspecial-moves)
-- [Critical Arts](#scritical-arts) 
----
- <a name="sseparators"></a>
-#### Separators
-Use `,` to separate inputs
-> `mp, mp, hp`
+- [Buttons/Motions](#sbuttons)
+- [Character Moves](#scharmoves)
+    - [Abigail](#abigail)
+    - [Akuma](#akuma)
+    - [Alex](#alex)
+    - [Balrog](#balrog)
+    - [Birdie](#birdie)
+    - [Cammy](#cammy)
+    - [Chun-Li](#chunli)
+    - [Dhalsim](#dhalsim)
+    - [Ed](#ed)
+    - [F.A.N.G.](#fang)
+    - [Guile](#guile)
+    - [Ibuki](#ibuki)
+    - [Juri](#juri)
+    - [Karin](#karin)
+    - [Ken](#ken)
+    - [Kolin](#kolin)
+    - [Laura](#laura)
+    - [M. Bison](#mbison)
+    - [Menat](#menat)
+    - [Nash](#nash)
+    - [Necalli](#necalli)
+    - [R. Mika](#rmika)
+    - [Rashid](#rashid)
+    - [Ryu](#ryu)
+    - [Urien](#urien)
+    - [Vega](#vega)
+    - [Zangief](#zangief)
 
-Use `>` to show a chain
-> `lk> mk> mh`
-
-When using `xx` to notate a `cancel` be sure to surround it with `space`
-> `c.mk xx qcf+p`
 <a name="sbuttons"></a>
-#### Buttons
-Punch
-> ` lp, mp, hp, st.lp, st.mp, st.hp, jab, strong, fierce`
+## Buttons/Motions
+### Separator 
+`,`,`xx`    
+### Chain 
+`>`,`~`    
+### Punch  
+`p`    
+### Light Punch 
+`lp`,`st.lp`,`s.lp`,`jab`,`st.jab`    
+### Medium Punch 
+`mp`,`st.mp`,`s.mp`,`strong`,`st.strong`    
+### Heavy Punch 
+`hp`,`st.hp`,`s.hp`,`fierce`,`st.fierce`    
+### Crouching Light Punch 
+`cr.lp`,`c.lp`,`cr.jab`    
+### Crouching Medium Punch 
+`cr.mp`,`c.mp`,`cr.strong`    
+### Crouching Heavy Punch 
+`cr.hp`,`c.hp`,`cr.fierce`    
+### Jumping Light Punch 
+`j.lp`,`j.jab`    
+### Jumping Medium Punch 
+`j.mp`,`j.strong`    
+### Jumping Heavy Punch 
+`j.hp`,`j.fierce`    
+### Punch X2 
+`pp`, `2p`    
+### Kick 
+`k`    
+### Light Kick 
+`lk`,`st.lk`,`s.lk`,`short`,`st.short`    
+### Medium Kick 
+`mk`,`st.mk`,`s.mk`,`forward`,`st.forward`    
+### Heavy Kick 
+`hk`,`st.hk`,`s.hk`,`roundhouse`,`st.roundhouse`    
+### Crouching Light Kick 
+`cr.lk`,`c.lk`,`cr.short`    
+### Crouching Medium Kick 
+`cr.mk`,`c.mk`,`cr.forward`    
+### Crouching Heavy Kick 
+`cr.hk`,`c.hk`,`cr.roundhouse`    
+### Jumping Light Kick 
+`j.lk`,`j.short`    
+### Jumping Medium Kick 
+`j.mk`,`j.forward`    
+### Jumping Heavy Kick 
+`j.hk`,`j.roundhouse`    
+### Forward 
+`f`,`6`    
+### Back 
+`b`,`4`    
+### Up 
+`u`,`8`    
+### Down 
+`d`,`2`    
+### Down Forward 
+`df`,`d/f`,`3`    
+### Down Back 
+`db`,`d/b`,`1`    
+### Up Forward 
+`uf`,`u/f`,`9`    
+### Up Back 
+`ub`,`u/b`,`7`    
+### Neutral 
+`n`,`5`    
+### Hold Back 
+`hb`    
+### Hold Down 
+`hd`    
+### Quarter Circle Forward 
+`qcf`,`236`    
+### Quarter Circle Forward 
+`qcb`,`214`    
+### Dragon Punch Motion Forward 
+`dp`,`fqcf`,`dpf`,`623`    
+### Dragon Punch Motion Back 
+`rdp`,`bqcb`,`dpb`,`421`    
+### Half Circle Forward 
+`hcf`,`41236`    
+### Half Circle Back 
+`hcb`,`63214`    
+### Full Circle Forward 
+`fcf`,`360`,`63214789`    
+### Full Circle Back 
+`fcb`,`41236987`    
+### Charge Back Forward 
+`cbf`,`[4]6`    
+### Charge Down Up 
+`cdu`,`[2]8`    
+### Super Quarter Circle Forward 
+`qcfqcf`,`236236`    
+### Super Quarter Circle Back 
+`qcbqcb`,`214214`    
+### Super Full Circle Forward 
+`fcffcf`,`720`,`6321478963214789`    
+### Super Charge Back Forward 
+`hbfbf`,`[4]646`    
+### Press Punch x2 
+`pp`,`2p`    
+### Press Punch x3 
+`ppp`,`3p`    
+### Press Kick x2 
+`kk`,`2k`    
+### Press Kick x2 
+`kkk`,`3k`    
+### Hold One Button 
+`h1b`    
+### Hold Two Buttons
+`h2b`    
+### Tap Punch 
+`tapp`    
+### V Skill 
+`vskill`, `v skill`    
+### V Trigger 
+`vtrigger`, `v trigger`    
+### Counter Hit 
+`ch`    
+### Crush Counter 
+`cc`    
 
-Kick
-> `lk, mk, hk, st.lk, st.mk, st.hk, short, forward, roundhouse`
+<a name="scharmoves"></a>
+## Character Moves
+> Use this format for specific button strengths
+`[button strength] [move name]`
+Example: `hp hadoken`
 
-Crouching/Jumping/Standing (add `cr.`, `c.`, `j,`, `st.` or `s.` ) to beginning
->Example:
-`cr.lp, j.lk, st.fierce` 
-V-trigger/V-skill
-`vtrigger, v trigger, vskill, v skill`
-<a name="smotions"></a>
-#### Motions
-Direction
-> `db, d, df, b, n, f, ub, u, uf, 1, 2, 3, 4, 5, 6, 7, 8, 9`
-
-Quarter Circle Forward/Back
-> `qcf, qcb, 236, 214`
-
-Dragon Punch Forward/Back
-> `dp, rdp, fqcf, fqcb, 623, 421`
-
-Charge Back/Forward
->`cbf, [4]6`
-
-Charge Down/Up
-> `cdu, [2]8`
-
-Half Circle Forward/Back
-> `hcf, hcb, 41236, 63214`
-
-Full Circle Forward/Back
-> `fcf, fcb, 360, 63214789, 41236987`
-
-[n] Kicks/Punch
-> `p, pp, 2p, ppp, 3p, k, kk, 2k, kkk, 3k`
-
-Hold [n] Button
-> `h1b, h2b`
-
-Tap Punch
-> `tapp`
-<a name="scommand-normals"></a>
-#### Command Normals
-Type a `direction` `+` `button strength`
->`Correct -> f+mp` 
-`Incorrect -> f mp`
-<a name="sspecial-moves"></a>
-#### Special Moves
-Most special moves are supported by writing the full name
-> `hadoken -> Outputs qcf+p`
-
-To add a button strength type a `button stength` followed by a `space` and then a `special move`
->`mp hadoken -> Outputs "mp+qcf"`
-`hk spinning bird kick -> Outputs "[2]8+hk"`
-`ex spd -> Outputs "360+pp"`
-<a name="scritical-arts"></a>
-#### Critical Arts
-Use two motions in a row + a button
-> `qcfqcf+p`
-For charge supers...
-> `[4]646+p`
+<a name="abigail"></a>
+### Abigail 
+`abigail punch`, `giant flip`, `abigail smash`, `nitro charge` 
+<a name="akuma"></a>
+### Akuma 
+`hadoken`,`tatsu`, `shoryuken`, `sekia goshoha`, `red fireball`, `fireball`, `hyakkishu`, `demon flip`
+<a name="alex"></a>
+### Alex 
+`flash chop`, `chop`, `slash elbow`, `slash`, `air knee smash`, `aks`, `power bomb`, `power drop`, `air stampede`, `head crush`
+<a name="balrog"></a>
+### Balrog 
+`dash straight`, `straight`, `dash grand blow`, `dash low`, `screw smash`, `upper`, `turn punch`, `tap`
+<a name="birdie"></a>
+### Birdie 
+`bull head`, `bull horn`, `hanging chain`, `chain`, `killing head`, `bull revenger`
+<a name="cammy"></a>
+### Cammy 
+`spiral arrow`, `arrow`, `cannon strike`, `cannon spike`, `hooligan combination`, `hooligan`
+<a name="chunli"></a>
+### Chun-Li 
+`kikoken`, `hyakuretsu`, `hyakuretsukyaku`, `legs`,`spinning bird kick`, `sbk`
+<a name="dhalsim"></a>
+### Dhalsim 
+`yoga fire`, `yoga flame`, `flame`, `yoga gale`, `gale`
+<a name="ed"></a>
+### Ed 
+`psycho upper`, `psycho rising`, `psycho flicker`
+<a name="fang"></a>
+### F.A.N.G. 
+`nishikyu`, `bomb`, `sotoja`, `lunge`, `ryubenda`, `mist`, `nikankyaku`
+<a name="guile"></a>
+### Guile 
+`sonic boom`, `flash kick`
+<a name="ibuki"></a>
+### Ibuki 
+`kasumigake`, `dash`, `kazekiri`, `raida`, `kunai`, `kunai ikkinage`, `kunai hoju`
+<a name="juri"></a>
+### Juri 
+`fuharenkyaku`, `fuha`, `tensenrin`, `pinwheel`, `ryodansatsu`
+<a name="karin"></a>
+### Karin 
+`seppo`, `mujinkyaku`, `mujin`, `ressenha`, `guren ken`, `tenko`, `jfl`
+<a name="ken"></a>
+### Ken 
+`hadoken`,`tatsu`, `shoryuken`, `fireball`
+<a name="kolin"></a>
+### Kolin 
+`frost touch`, `parabellum`, `hands`, `vanity step`, `hailstorm`
+<a name="laura"></a>
+### Laura 
+`bolt charge`, `bolt`, `thunder clap`, `clap`, `sunset wheel`
+<a name="mbison"></a>
+### M. Bison 
+`psycho blast`, `double knee press`, `knee press`, `scissor kick`, `psycho inferno`, `inferno`, `head press`, `head stomp`
+<a name="menat"></a>
+### Menat 
+`soul sphere`, `guardian of the sun`, `gots`
+<a name="nash"></a>
+### Nash 
+`sonic scythe`, `sythe`, `moonsault slash `, `moonsault`, `ms`, `tragedy assault`, `ta`
+<a name="necalli"></a>
+### Necalli 
+`disc guidance`, `raging light`, `mask of tlalli`, `valiant rebellion`, `stomp`
+<a name="rmika"></a>
+### R. Mika 
+`shooting peach`,`wingless airplane`, `wingless`, `rainbow typhoon`, `brimstone`
+<a name="rashid"></a>
+### Rashid 
+`spinning mixer`, `mixer`, `eagle spike`, `es`, `whirlwind shot`, `wws`
+<a name="ryu"></a>
+### Ryu 
+`hadoken`,`tatsu`, `shoryuken`, `fireball`
+<a name="urien"></a>
+### Urien 
+`chariot tackle`, `tackle`, `violence knee drop`, `knee`, `dangerous headbutt`, `headbutt`, `metallic sphere`
+<a name="vega"></a>
+### Vega 
+`flying barcelona attack`, `barcelona`, `fba`, `izuna drop`, `id`, `grand izuna drop`, `gid`, `crimson terror`, `ct`, `aurora spin edge`, `ase`, `switch claw`
+<a name="zangief"></a>
+### Zangief 
+`screw pile driver`, `spd`, `borscht dynamite`, `air spd`, `double lariat`, ` lariat`, `siberian express`
