@@ -7,9 +7,7 @@
 <a name="tbuttons"></a>
 ## Buttons/Motions
 > NOTE:  Combine terms using `+`
-Example: 
-`1+2 -> Outputs "1+2`
-`1 2 -> Outputs "1","2"`
+Example:`1+2 -> Outputs "1+2"` `1 2 -> Outputs "1","2"`
 - Separator  
 `,`,`_`    
 - Forward  
