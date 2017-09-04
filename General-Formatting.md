@@ -12,7 +12,7 @@
  Generally, commas are used to separate inputs
  > `mp,mp, qcf+p`
  
- Combine inputs using "+".
+ Combine inputs using `+`.
  > `1+2`-->`Outputs "1+2"`
  `1 2`-->`Outputs "1" "2"`
  
