@@ -106,7 +106,7 @@
 `hd`    
 - Quarter Circle Forward  
 `qcf`,`236`    
-- Quarter Circle Forward  
+- Quarter Circle Back  
 `qcb`,`214`    
 - Dragon Punch Motion Forward  
 `dp`,`fqcf`,`dpf`,`623`    
