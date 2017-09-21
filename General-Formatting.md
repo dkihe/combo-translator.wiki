@@ -1,13 +1,7 @@
 ## Formatting 
-- [Comments](#gcomments)
 - [Inputs](#ginputs)
 
 ---
-<a name="gcomments"></a>
-#### Comments
- Use parentheses to add comments to your combo
- > `(comment using parentheses)`
- <a name="ginputs"></a>
 #### Inputs
  Generally, commas are used to separate inputs
  > `mp,mp, qcf+p`
