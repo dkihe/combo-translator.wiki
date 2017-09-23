@@ -1,4 +1,5 @@
 - [Buttons/Motions](#buttons)
+- [Character Moves](#charmoves)
 
 <a name="buttons"></a>
 ## Buttons/Motions
@@ -113,4 +114,8 @@
 - Soul    
 `soul`      
 - Tiger Knee        
-`tk`  
+`tk`      
+   
+<a name="charmoves"></a>
+## Character Moves
+> Work in progress...
