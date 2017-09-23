@@ -1,4 +1,5 @@
-**CASE SENSITIVE**
+_**CASE SENSITIVE**_
+
 
 - [Buttons/Motions](#buttons)
 - [Character Moves](#charmoves)
