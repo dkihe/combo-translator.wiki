@@ -11,17 +11,17 @@
 `>`,`~`    
 - Cancel    
 `xx`    
-- Light 
+- Light      
 `l`,`L`,`A`
-- Medium
+- Medium    
 `m`,`M`,`B`        
-- Heavy 
+- Heavy     
 `h`,`H`,`C`
-- Special
+- Special    
 `s`,`S`
-- Assist 1
+- Assist 1    
 `a1`,`A1` 
-- Assist 2
+- Assist 2    
 `a2`,`A2`                
 - Forward  
 `f`,`6`    
