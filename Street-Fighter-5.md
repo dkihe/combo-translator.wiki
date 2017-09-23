@@ -44,18 +44,10 @@
 `mp`,`st.mp`,`s.mp`,`strong`,`st.strong`    
 - Heavy Punch  
 `hp`,`st.hp`,`s.hp`,`fierce`,`st.fierce`    
-- Crouching Light Punch  
-`cr.lp`,`c.lp`,`cr.jab`    
-- Crouching Medium Punch  
-`cr.mp`,`c.mp`,`cr.strong`    
-- Crouching Heavy Punch  
-`cr.hp`,`c.hp`,`cr.fierce`    
-- Jumping Light Punch  
-`j.lp`,`j.jab`    
-- Jumping Medium Punch  
-`j.mp`,`j.strong`    
-- Jumping Heavy Punch  
-`j.hp`,`j.fierce`    
+- Crouching  
+`cr`     
+- Jumping  
+`j`    
 - Press Punch x2  
 `pp`,`2p`    
 - Press Punch x3  
@@ -68,18 +60,6 @@
 `mk`,`st.mk`,`s.mk`,`forward`,`st.forward`    
 - Heavy Kick  
 `hk`,`st.hk`,`s.hk`,`roundhouse`,`st.roundhouse`    
-- Crouching Light Kick  
-`cr.lk`,`c.lk`,`cr.short`    
-- Crouching Medium Kick  
-`cr.mk`,`c.mk`,`cr.forward`    
-- Crouching Heavy Kick  
-`cr.hk`,`c.hk`,`cr.roundhouse`    
-- Jumping Light Kick  
-`j.lk`,`j.short`    
-- Jumping Medium Kick  
-`j.mk`,`j.forward`    
-- Jumping Heavy Kick  
-`j.hk`,`j.roundhouse` 
 - Press Kick x2  
 `kk`,`2k`    
 - Press Kick x2  
@@ -102,10 +82,22 @@
 `ub`,`u/b`,`7`    
 - Neutral  
 `n`,`5`    
+- Hold Forward  
+`hf`,`[6]`    
 - Hold Back  
-`hb`    
+`hb`,`[4]`    
+- Hold Up  
+`hu`,`[8]`    
 - Hold Down  
-`hd`    
+`hd`,`[2]`    
+- Hold Down Forward  
+`hdf`,`hd/f`,`[3]`    
+- Hold Down Back  
+`hdb`,`hd/b`,`[1]`    
+- Hold Up Forward  
+`huf`,`hu/f`,`[9]`    
+- Hold Up Back  
+`hub`,`hu/b`,`[7]`    
 - Quarter Circle Forward  
 `qcf`,`236`    
 - Quarter Circle Back  
@@ -135,25 +127,33 @@
 - Super Charge Back Forward  
 `hbfbf`,`[4]646`    
 - Hold One Button  
-`h1b`    
-- Hold Two Buttons 
-`h2b`    
+`h1b`       
+- Hold Two Buttons     
+`h2b`
+- Hold    
+`hold`,`h`    
 - Tap Punch  
 `tapp`    
 - V Skill  
 `vskill`, `v skill`    
 - V Trigger  
 `vtrigger`, `v trigger`    
-- Counter Hit 
+- Counter Hit     
 `ch`    
-- Crush Counter 
-`cc`   
+- Crush Counter     
+`cc` 
+- Tiger Knee    
+`tk`  
 
 <a name="scharmoves"></a>
 ## Character Moves
-> Use this format for specific button strengths
-`[button strength] [move name]`
-Example: `hp hadoken`
+> Use this format for specific button strengths    
+`[button strength] [move name]`    
+Example: `hp hadoken`    
+    
+> If move uses a TK input, add "tk" to the front.    
+`[tk][optional button strength] [move name]`    
+Example: `tk lp yoga gale` OR `tk yoga gale`
 
 <a name="abigail"></a>
 ### Abigail 
