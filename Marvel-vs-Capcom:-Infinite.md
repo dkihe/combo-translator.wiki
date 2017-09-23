@@ -98,7 +98,7 @@
 `tag`
 - Surge    
 `surge`
--Storm    
+- Storm    
 `storm`
 - Power    
 `power`
