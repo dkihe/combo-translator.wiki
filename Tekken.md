@@ -116,11 +116,11 @@ Example:`1+2 -> Outputs "1+2"` `1 2 -> Outputs "1","2"`
 > Work in progress...
 Certain characters have moves that go directly into a stance change.  This is a list of terms that will output a stance switch notation.
 
-- Destroy Form/Chainsaw Stance
-`DES`,`chainsaw`
-- Starburst
+- Destroy Form/Chainsaw Stance    
+`DES`,`chainsaw`   
+- Starburst    
 `STB`,`STR`
-- Hand Stand Position
+- Hand Stand Position    
 `HSP`
 
 <a name="charmoves"></a>
