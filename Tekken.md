@@ -68,21 +68,21 @@ Example:`1+2 -> Outputs "1+2"` `1 2 -> Outputs "1","2"`
 `3`
 - Four    
 `4`
-- Side Step
+- Side Step    
 `ss`,`SS`
-- Side Step Right
+- Side Step Right    
 `ssr`,`SSR`
-- Side Step Left
+- Side Step Left    
 `ssl`,`SSL`
-- Side Walk
+- Side Walk    
 `sw`,`SW`
-- Full Crouch
+- Full Crouch    
 `fc`,`FC`
-- Face Down
+- Face Down    
 `fd`,`FD`
-- Back Turn
+- Back Turn    
 `bt`,`BT`
-- Knock Down
+- Knock Down    
 `knd`,`KND`
 - Crouch Dash    
 `cd`,`CD`
