@@ -1,5 +1,5 @@
-- [Buttons/Motions](#sbuttons)
-- [Character Moves](#scharmoves)
+- [Buttons/Motions](#buttons)
+- [Character Moves](#charmoves)
     - [Abigail](#abigail)
     - [Akuma](#akuma)
     - [Alex](#alex)
@@ -28,7 +28,7 @@
     - [Vega](#vega)
     - [Zangief](#zangief)
 
-<a name="sbuttons"></a>
+<a name="buttons"></a>
 ## Buttons/Motions
 - Separator  
 `,`    
@@ -145,7 +145,7 @@
 - Tiger Knee    
 `tk`  
 
-<a name="scharmoves"></a>
+<a name="charmoves"></a>
 ## Character Moves
 > Use this format for specific button strengths    
 `[button strength] [move name]`    
