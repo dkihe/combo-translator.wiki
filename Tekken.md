@@ -113,7 +113,8 @@ Example:`1+2 -> Outputs "1+2"` `1 2 -> Outputs "1","2"`
 
 <a name="stance"></a>
 ## Stances
-> Work in progress...
+> Work in progress...    
+
 Certain characters have moves that go directly into a stance change.  This is a list of terms that will output a stance switch notation.
 
 - Destroy Form/Chainsaw Stance    
