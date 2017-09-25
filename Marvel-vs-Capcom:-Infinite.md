@@ -80,21 +80,29 @@
 - Dragon Punch Motion Forward  
 `dp`,`fqcf`,`dpf`,`623`    
 - Dragon Punch Motion Back  
-`rdp`,`bqcb`,`dpb`,`421`            
-- Down-Down
+`rdp`,`bqcb`,`dpb`,`421` 
+- Half Circle Forward  
+`hcf`,`41236`    
+- Half Circle Back  
+`hcb`,`63214`            
+- Down-Down    
 `dd`,`22`       
 - Hold    
 `hold`,`h`
-- Release
+- Release    
 `release`
 - Crouch  
 `cr`     
 - Jump  
 `j`
-- Super Jump    
+- Air    
+`a`,`air`
+- Super Jump        
 `sj`
-- Dash    
-`dash`    
+- Dash        
+`dash`
+- Air Dash        
+`air dash`,`airdash`    
 - Tag     
 `tag`
 - Surge    
