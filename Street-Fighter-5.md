@@ -27,6 +27,7 @@
     - [Urien](#urien)
     - [Vega](#vega)
     - [Zangief](#zangief)
+    - [Zeku](#zeku)
 
 <a name="buttons"></a>
 ## Buttons/Motions
@@ -236,5 +237,6 @@ Example: `tk lp yoga gale` OR `tk yoga gale`
 <a name="zangief"></a>
 ### Zangief 
 `screw pile driver`, `spd`, `borscht dynamite`, `air spd`, `double lariat`, ` lariat`, `siberian express`
+<a name="zeku"></a>
 ### Zeku 
 `jakura`, `bushin sho`, `sho`, `sangoku otoshi`, `sangoku`, ` otoshi`, `hozanto`, `shukumyo`, `hayagake`, `koku`, `teki`, `ban`
