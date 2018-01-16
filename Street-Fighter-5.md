@@ -24,6 +24,7 @@
     - [R. Mika](#rmika)
     - [Rashid](#rashid)
     - [Ryu](#ryu)
+    - [Sakura](#sakura)
     - [Urien](#urien)
     - [Vega](#vega)
     - [Zangief](#zangief)
@@ -127,18 +128,21 @@
 `fcffcf`,`720`,`6321478963214789`    
 - Super Charge Back Forward  
 `hbfbf`,`[4]646`    
-- Hold One Button  
-`h1b`       
-- Hold Two Buttons     
-`h2b`
-- Hold    
-`hold`,`h`    
+- Release One Button  
+`r1b`       
+- Release Two Buttons     
+`r2b`
+- Release    
+`release`,`r`    
 - Tap Punch  
 `tapp`    
 - V Skill  
 `vskill`, `v skill`    
-- V Trigger  
-`vtrigger`, `v trigger`    
+- V Trigger 1 
+`vt`, `vt1`, `vtrigger`, `vtrigger1` 
+- V Trigger 2 
+`vt2`, `vtrigger2`
+`vtrigger`, `v trigger`   
 - Counter Hit     
 `ch`    
 - Crush Counter     
@@ -212,7 +216,7 @@ Example: `tk lp yoga gale` OR `tk yoga gale`
 `psycho blast`, `double knee press`, `knee press`, `scissor kick`, `psycho inferno`, `inferno`, `head press`, `head stomp`
 <a name="menat"></a>
 ### Menat 
-`soul sphere`, `guardian of the sun`, `gots`
+`soul sphere`, `guardian of the sun`, `gots`, `soul spark`
 <a name="nash"></a>
 ### Nash 
 `sonic scythe`, `sythe`, `moonsault slash `, `moonsault`, `ms`, `tragedy assault`, `ta`
@@ -227,7 +231,7 @@ Example: `tk lp yoga gale` OR `tk yoga gale`
 `spinning mixer`, `mixer`, `eagle spike`, `es`, `whirlwind shot`, `wws`
 <a name="ryu"></a>
 ### Ryu 
-`hadoken`,`tatsu`, `shoryuken`, `fireball`
+`hadoken`,`tatsu`, `shoryuken`, `fireball`, `jodan sokutou geri`, `jodan`, `donkey kick`
 <a name="urien"></a>
 ### Urien 
 `chariot tackle`, `tackle`, `violence knee drop`, `knee`, `dangerous headbutt`, `headbutt`, `metallic sphere`
@@ -240,3 +244,6 @@ Example: `tk lp yoga gale` OR `tk yoga gale`
 <a name="zeku"></a>
 ### Zeku 
 `jakura`, `bushin sho`, `sho`, `sangoku otoshi`, `sangoku`, ` otoshi`, `hozanto`, `shukumyo`, `hayagake`, `koku`, `teki`, `ban`
+<a name="sakura"></a>
+### Sakura 
+`hadoken`, `tengyo hadoken`, `shouoken`, `shunpukyaku`
