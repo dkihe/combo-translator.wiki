@@ -65,7 +65,11 @@
 - Press Kick x2  
 `kk`,`2k`    
 - Press Kick x2  
-`kkk`,`3k`
+`kkk`,`3k`     
+- Any Button      
+`any`    
+- Any Button x2      
+`any2`    
 - Forward  
 `f`,`6`    
 - Back  
