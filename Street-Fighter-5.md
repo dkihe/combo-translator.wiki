@@ -138,10 +138,10 @@
 `tapp`    
 - V Skill  
 `vskill`, `v skill`    
-- V Trigger 1 
-`vt`, `vt1`, `vtrigger`, `vtrigger1` 
-- V Trigger 2 
-`vt2`, `vtrigger2`
+- V Trigger 1     
+`vt`, `vt1`, `vtrigger`, `vtrigger1`     
+- V Trigger 2     
+`vt2`, `vtrigger2`    
 `vtrigger`, `v trigger`   
 - Counter Hit     
 `ch`    
