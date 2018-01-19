@@ -140,6 +140,8 @@
 `release`,`r`    
 - Tap Punch  
 `tapp`    
+- Tap Kick  
+`tapk` 
 - V Skill  
 `vskill`, `v skill`    
 - V Trigger 1     
@@ -235,7 +237,10 @@ Example: `tk lp yoga gale` OR `tk yoga gale`
 `spinning mixer`, `mixer`, `eagle spike`, `es`, `whirlwind shot`, `wws`
 <a name="ryu"></a>
 ### Ryu 
-`hadoken`,`tatsu`, `shoryuken`, `fireball`, `jodan sokutou geri`, `jodan`, `donkey kick`
+`hadoken`,`tatsu`, `shoryuken`, `fireball`, `jodan sokutou geri`, `jodan`, `donkey kick`    
+<a name="sakura"></a>
+### Sakura 
+`hadoken`, `tengyo hadoken`, `shouoken`, `shunpukyaku`     
 <a name="urien"></a>
 ### Urien 
 `chariot tackle`, `tackle`, `violence knee drop`, `knee`, `dangerous headbutt`, `headbutt`, `metallic sphere`
@@ -248,6 +253,3 @@ Example: `tk lp yoga gale` OR `tk yoga gale`
 <a name="zeku"></a>
 ### Zeku 
 `jakura`, `bushin sho`, `sho`, `sangoku otoshi`, `sangoku`, ` otoshi`, `hozanto`, `shukumyo`, `hayagake`, `koku`, `teki`, `ban`
-<a name="sakura"></a>
-### Sakura 
-`hadoken`, `tengyo hadoken`, `shouoken`, `shunpukyaku`
