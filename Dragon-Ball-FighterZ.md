@@ -61,8 +61,10 @@ _**CASE SENSITIVE**_
 - Dragon Rush
 `rush`    
 - Sparking Blast     
-`sparking`,`spark`,`sb`      
-- Tiger Knee        
+`sparking`,`spark`,`sb`  
+- Vanish    
+'vanish'        
+- Tiger Knee            
 `tk`      
    
 <a name="charmoves"></a>
