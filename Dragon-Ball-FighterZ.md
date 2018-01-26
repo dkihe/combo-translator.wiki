@@ -56,10 +56,10 @@ _**CASE SENSITIVE**_
 `sj`
 - Dash    
 `dash`
-- Super Dash    
-`super dash`,`sd`
-- Dragon Rush
-`rush`    
+- Super Dash        
+`super dash`,`sd`    
+- Dragon Rush    
+`rush`        
 - Sparking Blast     
 `sparking`,`spark`,`sb`  
 - Vanish    
