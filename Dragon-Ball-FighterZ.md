@@ -63,7 +63,7 @@ _**CASE SENSITIVE**_
 - Sparking Blast     
 `sparking`,`spark`,`sb`  
 - Vanish    
-'vanish'        
+`vanish`        
 - Tiger Knee            
 `tk`      
    
